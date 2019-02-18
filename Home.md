@@ -1,1 +1,1 @@
-Welcome to the finfetch wiki!
+Welcome! This wiki is mainly for info on finfetch!
