@@ -1,0 +1,2 @@
+Finfetch is a simple clock for the terminal/cmd that provides a fast and simple way of showing the time and date with ascii art. Finfetch was originally created for unix-based setups but also provides support for Windows and OSX.
+![](https://raw.githubusercontent.com/arkizenty/assets/master/finfetch/screenshot_2.0.png)
