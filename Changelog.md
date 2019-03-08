@@ -1,3 +1,6 @@
+## Ver 2.1
+* Fixed Spelling Errors
+
 ## Ver 2.0
 * Added Windows Support
 * New Real-Time Changes Mode
